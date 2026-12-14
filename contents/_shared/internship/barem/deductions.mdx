@@ -1,12 +1,10 @@
-## Worklog / Blog
+## Daily Worklog
 
-| Trường hợp                                             | Mức trừ / kết quả              |
-| ------------------------------------------------------ | ------------------------------ |
-| Thiếu một bài Blog                                     | Trừ **0.1 điểm/bài**           |
-| Blog không hiển thị rõ tài khoản đăng bài hoặc tác giả | Trừ **0.1 điểm/bài**           |
-| Thiếu Blog hoặc Daily Worklog                          | Worklog / Blog = **0 điểm**    |
-| Template hoặc format không đạt                         | Có thể mất tối đa **0.2 điểm** |
-| Nội dung không rõ, sai chủ đề hoặc thiếu references    | Có thể mất tối đa **0.3 điểm** |
+| Trường hợp                                                   | Mức trừ / kết quả          |
+| ------------------------------------------------------------ | -------------------------- |
+| Thiếu Daily Worklog                                          | Daily Worklog = **0 điểm** |
+| Phần Worklog viết sơ sài                                     | Trừ **0.2 điểm**           |
+| Phần Worklog không rõ ràng, sai chủ đề hoặc thiếu references | Trừ **0.3 điểm**           |
 
 ## Architecture
 
@@ -15,7 +13,7 @@
 | Architecture hoàn toàn do AI tạo                 | Trừ **1.0 điểm** trong Architecture                |
 | Vi phạm Well-Architected                         | Trừ **0.5 điểm/pillar** đang được chấm             |
 | Sai AWS icon, service, tên, flow hoặc mục đích   | Trừ tối đa **0.5 điểm** tiêu chuẩn AWS             |
-| Diagram mờ, chồng chéo, bố cục hoặc flow khó đọc | Trừ tối đa **0.2 điểm** thẩm mỹ                    |
+| Diagram mờ, chồng chéo, bố cục hoặc flow khó đọc | Trừ trong tiêu chí chuẩn AWS và thẩm mỹ diagram    |
 | Production không thể hiện đúng Architecture      | Tính tối đa **một nửa điểm Architecture đạt được** |
 | Architecture không đúng chuẩn nhưng tự vẽ        | Chỉ ghi nhận điểm công vẽ theo barem               |
 | Sustainability                                   | Không chấm / không áp dụng                         |
@@ -24,38 +22,50 @@ Các mức trừ trên chỉ áp dụng trong Architecture. Architecture không 
 
 ## Proposal / Workshop
 
-| Trường hợp                                                      | Mức trừ / kết quả                              |
-| --------------------------------------------------------------- | ---------------------------------------------- |
-| Không có Architecture                                           | Proposal / Workshop = **0 điểm**               |
-| Không trình bày Workshop/Proposal                               | Proposal / Workshop = **0 điểm**               |
-| Copy bài đã có từ trước                                         | Proposal / Workshop = **0 điểm**               |
-| Thiếu phần COST                                                 | Mục Trình bày/Workshop = **0 điểm** theo barem |
-| Không có hình ảnh AWS Console chứng minh tài nguyên đã được tạo | Trừ **0.5 điểm** trong mục Trình bày/Workshop  |
-| Không có Demo hoặc sản phẩm minh chứng                          | Demo = **0 điểm**                              |
+| Trường hợp                                          | Mức trừ / kết quả                    |
+| --------------------------------------------------- | ------------------------------------ |
+| Không có Architecture                               | Proposal / Workshop = **0 điểm**     |
+| Không trình bày Workshop/Proposal                   | Proposal / Workshop = **0 điểm**     |
+| Copy bài đã có từ trước                             | Proposal / Workshop = **0 điểm**     |
+| Thiếu phần COST                                     | Workshop = **0 điểm**                |
+| Một phần trong template viết sơ sài                 | Trừ **0.2 điểm/phần** trong Workshop |
+| Một phần không rõ ràng, kể cả thiếu ảnh AWS Console | Trừ **0.3 điểm/phần** trong Workshop |
+| Không có Demo hoặc sản phẩm minh chứng              | Demo = **0 điểm**                    |
+
+Mỗi phần trong template chỉ bị áp dụng một mức trừ. Workshop và Demo không được thấp hơn **0 điểm**.
 
 ## Thái độ / Tác phong
 
 | Trường hợp                                                             | Mức trừ / kết quả                                                   |
 | ---------------------------------------------------------------------- | ------------------------------------------------------------------- |
 | Gian dối / không trung thực                                            | Thái độ = **0/1 điểm**                                              |
-| Vắng không phép / không lý do                                          | Trừ **0.3 điểm/buổi** ở Tuân thủ nội quy                            |
+| Vắng không phép từ buổi thứ 4 trở đi                                   | Trừ thêm điểm Thái độ tùy mức độ vi phạm                            |
+| Rời văn phòng trong giờ làm việc quá 1 tiếng                           | Trừ **0.2 điểm** Thái độ và hủy buổi lên văn phòng                  |
 | Tự ý bỏ về hoặc bỏ về sau giờ nghỉ trưa                                | Tuân thủ nội quy = **0/1 điểm**                                     |
 | Hút thuốc trong tòa nhà                                                | Thái độ = **0/1**, Tuân thủ = **0/1**, hủy thực tập tại FCAJ        |
 | Vi phạm nội quy khác (làm việc riêng, đi trễ, trang phục, mang dép...) | Trừ **0.2 điểm/lần** theo mức độ; có thể ảnh hưởng thêm mục Thái độ |
 
 ## Chuyên cần
 
-| Trường hợp                       | Mức trừ / kết quả                     |
-| -------------------------------- | ------------------------------------- |
-| Thiếu một buổi Office            | Trừ **0.1 điểm/buổi**, tối đa đến 0.5 |
-| Thiếu một Event                  | Trừ **0.3 điểm/Event**                |
-| Event có ảnh thiếu hoặc không rõ | Event đó chỉ tính **0.2 điểm**        |
+| Trường hợp                                      | Mức trừ / kết quả                          |
+| ----------------------------------------------- | ------------------------------------------ |
+| Vắng không phép (lịch Approved nhưng không lên) | Trừ **0.25 điểm/buổi** ở Office            |
+| Check-in với bảo vệ sau 09:30                   | Tính vắng, trừ **0.25 điểm/buổi** ở Office |
+| Chưa đủ 10 buổi Office                          | Trừ **0.1 điểm/buổi còn thiếu**            |
+| Buổi bị hủy do rời văn phòng quá 1 tiếng        | Không tính vào số buổi Office hợp lệ       |
+| Thiếu một Event                                 | Trừ **0.3 điểm/Event**                     |
+| Event có ảnh thiếu hoặc không rõ                | Event đó chỉ tính **0.2 điểm**             |
+
+Tổng mức trừ của Office tối đa là **0.5 điểm**.
 
 ## Bonus
 
-| Trường hợp                         | Kết quả            |
-| ---------------------------------- | ------------------ |
-| Thiếu một trong ba điều kiện Bonus | Bonus = **0 điểm** |
-| Đủ cả ba điều kiện                 | Cộng **+0.5 điểm** |
+| Trường hợp                                    | Kết quả                              |
+| --------------------------------------------- | ------------------------------------ |
+| Thiếu một trong ba điều kiện Bonus hoàn thành | Bonus hoàn thành = **0 điểm**        |
+| Đủ cả ba điều kiện Bonus hoàn thành           | Cộng **+0.5 điểm**                   |
+| Có 01 bài Blog được duyệt                     | Cộng **+0.6 điểm**                   |
+| Blog không được duyệt                         | Không được cộng điểm Blog            |
+| Tham gia làm speaker                          | Cộng **+1.0 điểm**, chỉ cộng một lần |
 
 Hậu quả ngoài điểm số (hủy thực tập, truy IP, bồi thường, chi phí vệ sinh thảm) xem tại [Xử lý vi phạm](/violations).
